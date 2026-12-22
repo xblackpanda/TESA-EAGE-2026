@@ -1,0 +1,13 @@
+.venv/
+.venv-linux/
+__pycache__/
+
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+*.tif
+*.tiff
+*.heic
